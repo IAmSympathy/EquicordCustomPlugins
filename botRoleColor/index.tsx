@@ -11,24 +11,28 @@ import { findByProps } from "@webpack";
 import { FluxDispatcher, GuildStore, SelectedGuildStore } from "@webpack/common";
 import backgroundImageB64 from "file://./assets/background.png?base64";
 import bannerB64 from "file://./assets/banner.png?base64";
+import bgCountrysideB64 from "file://./assets/BGs/Channels/Countryside.jpg?base64";
 import bgFrostpostB64 from "file://./assets/BGs/Channels/Frostpost.jpg?base64";
+import bgGiantJunkyardB64 from "file://./assets/BGs/Channels/GiantJunkyard.jpg?base64";
+import bgHatshepsutB64 from "file://./assets/BGs/Channels/Hatshepsut.jpg?base64";
+import bgKarnakB64 from "file://./assets/BGs/Channels/Karnak.jpg?base64";
 import bgKronorB64 from "file://./assets/BGs/Channels/Kronor.jpg?base64";
 import bgLandofTheDamnedB64 from "file://./assets/BGs/Channels/LandofTheDamned.jpg?base64";
 import bgMentalInstitutionB64 from "file://./assets/BGs/Channels/MentalInstitution.jpg?base64";
 import bgNetricsaB64 from "file://./assets/BGs/Channels/Netricsa.png?base64";
+import bgNexaB64 from "file://./assets/BGs/Channels/Nexa.png?base64";
 import bgOilRigB64 from "file://./assets/BGs/Channels/OilRig.jpg?base64";
+import bgPompeiB64 from "file://./assets/BGs/Channels/Pompei.jpg?base64";
+import bgRiverdanceB64 from "file://./assets/BGs/Channels/Riverdance.jpg?base64";
 import bgSaratogaB64 from "file://./assets/BGs/Channels/Saratoga.png?base64";
 import bgSiberiaB64 from "file://./assets/BGs/Channels/Siberia.jpg?base64";
+import bgSierraDeChiapasB64 from "file://./assets/BGs/Channels/SierraDeChiapas.jpg?base64";
 import bgSiriusB64 from "file://./assets/BGs/Channels/Sirius.jpg?base64";
 import bgSSSCenterpriceB64 from "file://./assets/BGs/Channels/SSSCenterprice.jpg?base64";
-import bgCountrysideB64 from "file://./assets/BGs/Channels/Countryside.jpg?base64";
-import bgGiantJunkyardB64 from "file://./assets/BGs/Channels/GiantJunkyard.jpg?base64";
-import bgNexaB64 from "file://./assets/BGs/Channels/Nexa.png?base64";
-import bgSierraDeChiapasB64 from "file://./assets/BGs/Channels/SierraDeChiapas.jpg?base64";
 import bgTNSSSMPB64 from "file://./assets/BGs/Channels/TNSS-SMP2.png?base64";
 import bgTNSSSMPBridgeB64 from "file://./assets/BGs/Channels/TNSS-SMP2-bridge.png?base64";
-import bgTNSSLB64 from "file://./assets/BGs/Servers/TNSSL-Spring.jpg?base64";
 import bgTreetopsB64 from "file://./assets/BGs/Channels/Treetops.jpg?base64";
+import bgTNSSLB64 from "file://./assets/BGs/Servers/TNSSL-Summer.jpg?base64";
 import crystalGemB64 from "file://./assets/crystal-gem.webp?base64";
 
 import {
@@ -2012,6 +2016,10 @@ const CUSTOM_EFFECTS: CustomEffect[] = [
 // Définis une constante pour chaque image et réutilise-la sur plusieurs channels.
 // Format : channelId → url
 
+const BG_HATSHEPSUT = bgHatshepsutB64 ? `data:image/jpeg;base64,${bgHatshepsutB64}` : "";
+const BG_KARNAK = bgKarnakB64 ? `data:image/jpeg;base64,${bgKarnakB64}` : "";
+const BG_RIVERDANCE = bgRiverdanceB64 ? `data:image/jpeg;base64,${bgRiverdanceB64}` : "";
+const BG_POMPEI = bgPompeiB64 ? `data:image/jpeg;base64,${bgPompeiB64}` : "";
 const BG_FROSTPOST = bgFrostpostB64 ? `data:image/jpeg;base64,${bgFrostpostB64}` : "";
 const BG_KRONOR = bgKronorB64 ? `data:image/jpeg;base64,${bgKronorB64}` : "";
 const BG_LAND_DAMNED = bgLandofTheDamnedB64 ? `data:image/jpeg;base64,${bgLandofTheDamnedB64}` : "";
@@ -2041,10 +2049,10 @@ const CHANNEL_BGS: Record<string, string> = {
     "1159632067072630794": BG_SARATOGA, // #saratoga
     "1159553247158214737": BG_SARATOGA, // #saratoga
 
-    "1174901601757040700": BG_SierraDeChiapas, // #land-of-the-damned
-    "1278197210470944828": BG_GiantJunkyard, // #frostpost
-    "1025941810499039272": BG_Treetops , // #oil-rig
-    "829527572374224916": BG_Countryside, // #siberia
+    "1174901601757040700": BG_HATSHEPSUT, // #land-of-the-damned
+    "1278197210470944828": BG_RIVERDANCE, // #frostpost
+    "1025941810499039272": BG_KARNAK , // #oil-rig
+    "829527572374224916": BG_POMPEI, // #siberia
 
     "1468019853108711474": BG_NETRICSA, // #netricsa
     "1464063041950974125": BG_NETRICSA, // #netricsa
