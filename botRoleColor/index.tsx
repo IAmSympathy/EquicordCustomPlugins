@@ -147,6 +147,12 @@ function removeHideTagsStyle() {
 
 // roleId → données de couleur à injecter
 const HARDCODED_ROLE_COLORS: Record<string, RoleColorData> = {
+    // Witchbride
+    "1480033588576649457": {
+        colorStrings: { primaryColor: "#571078", secondaryColor: "#6c248d", tertiaryColor: undefined },
+        colors: { primary_color: 10822875, secondary_color: 5842064, tertiary_color: undefined },
+        displayNameStyles: null,
+    },
     // Ugh-Zan
     "829521404214640671": {
         colorStrings: { primaryColor: "#de5313", secondaryColor: "#aa3701", tertiaryColor: undefined },
