@@ -10,7 +10,7 @@ import { showNotification } from "@api/Notifications";
 import { definePluginSettings } from "@api/Settings";
 import { Logger } from "@utils/Logger";
 import definePlugin, { OptionType, PluginNative } from "@utils/types";
-import { Alerts, Button, React, showToast, Toasts } from "@webpack/common";
+import { Alerts, Button, React, showToast } from "@webpack/common";
 
 const Native = VencordNative.pluginHelpers.CustomPluginsUpdater as PluginNative<typeof import("./native")>;
 
@@ -62,7 +62,7 @@ const settings = definePluginSettings({
             <Button onClick={async () => {
                 await DataStore.del(DATASTORE_KEY_PLUGINS);
                 notifiedPluginsThisSession = false;
-                showToast("SHA réinitialisé. Redémarrez Discord pour re-détecter une éventuelle mise à jour.", Toasts.Type.SUCCESS);
+                showToast({ text: "SHA réinitialisé. Redémarrez Discord pour re-détecter une éventuelle mise à jour.", variant: "success" });
             }}>
                 Réinitialiser le SHA mémorisé
             </Button>
@@ -145,7 +145,7 @@ async function runUpdateScript(): Promise<void> {
     try {
         const result = await Native.launchUpdateScript();
         if (result.ok) {
-            showToast("Le script de mise à jour a été lancé !", Toasts.Type.SUCCESS);
+            showToast({ text: "Le script de mise à jour a été lancé !", variant: "success" });
         } else {
             logger.error("Impossible de lancer le script :", result.error);
             Alerts.show({
