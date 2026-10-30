@@ -8,9 +8,10 @@ import * as DataStore from "@api/DataStore";
 import { noticesQueue } from "@api/Notices";
 import { showNotification } from "@api/Notifications";
 import { definePluginSettings } from "@api/Settings";
+import { Button } from "@components/Button";
 import { Logger } from "@utils/Logger";
 import definePlugin, { OptionType, PluginNative } from "@utils/types";
-import { Alerts, Button, React, showToast } from "@webpack/common";
+import { Alerts, React, showToast } from "@webpack/common";
 
 const Native = VencordNative.pluginHelpers.CustomPluginsUpdater as PluginNative<typeof import("./native")>;
 
