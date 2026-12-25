@@ -5,6 +5,7 @@ Thumbs.db
 
 # Plugins désactivés (commencent par _)
 _*/
+!_equicord2/
 
 # Node modules si présents
 node_modules/
